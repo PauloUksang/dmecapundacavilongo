@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- SEO OTIMIZADO -->
+    <title>Direção Municipal da Educação - Capunda Cavilongo | Ensino de Qualidade</title>
+    <meta name="description" content="Direção Municipal da Educação de Capunda Cavilongo - Província da Huíla. Gestão educacional, matrículas, bolsas de estudo e apoio às escolas municipais.">
+    <meta name="keywords" content="educação Capunda Cavilongo, escolas Capunda, matrículas Angola, direção municipal educação, Huíla educação">
+    <meta name="author" content="Direção Municipal da Educação">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.educacaocapunda.co.ao">
+    
+    <!-- OPEN GRAPH / REDES SOCIAIS -->
+    <meta property="og:title" content="Direção Municipal da Educação - Capunda Cavilongo">
+    <meta property="og:description" content="Educação de qualidade para o futuro de Capunda Cavilongo">
+    <meta property="og:image" content="https://www.educacaocapunda.co.ao/img/og-image.jpg">
+    <meta property="og:url" content="https://www.educacaocapunda.co.ao">
+    <meta property="og:type" content="website">
+    
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%232B6B93'/%3E%3Cpath d='M30 40 L50 25 L70 40 L70 65 L50 80 L30 65 Z' fill='%23FFD966'/%3E%3Ctext x='35' y='70' font-family='Arial' font-size='30' fill='white'%3E📚%3C/text%3E%3C/svg%3E">
+    
+    <!-- FONTES GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FONT AWESOME (ÍCONES) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- ANIMAÇÃO SIMPLES -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        :root {
+            --primary: #1E3A5F;      /* Azul profundo - educação */
+            --secondary: #F4B223;    /* Dourado - sabedoria */
+            --accent: #2B6B93;        /* Azul médio */
+            --light: #F5F7FA;
+            --dark: #0A1A2B;
+            --success: #2E7D32;
+            --gradient: linear-gradient(135deg, #1E3A5F 0%, #2B6B93 100%);
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* ===== NAVEGAÇÃO ===== */
+        nav {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        
+        .logo-text span {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 1rem;
+            transition: 0.3s;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--secondary);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .menu-toggle {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: var(--gradient);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 0;
+            padding-top: 80px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 80%;
+            height: 200%;
+            background: rgba(255,255,255,0.05);
+            transform: rotate(35deg);
+            pointer-events: none;
+        }
+        
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.2);
+        }
+        
+        .hero-text .highlight {
+            color: var(--secondary);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .hero-text p {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+            display: inline-block;
+            border: 2px solid transparent;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--dark);
+            box-shadow: 0 10px 20px rgba(244, 178, 35, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(244, 178, 35, 0.4);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border-color: white;
+            color: white;
+        }
+        
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .hero-image {
+            position: relative;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 30px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+            border: 5px solid rgba(255,255,255,0.2);
+        }
+        
+        /* ===== SEÇÕES ===== */
+        .section {
+            padding: 100px 5%;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .section-header h2 {
+            font-size: 2.8rem;
+            color: var(--primary);
+            font-weight: 700;
+            position: relative;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            border-radius: 2px;
+        }
+        
+        .section-header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        
+        /* ===== CARDS SERVIÇOS ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            text-align: center;
+            border-bottom: 4px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--secondary);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 2.5rem;
+            transition: 0.3s;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: rotateY(180deg);
+            background: var(--secondary);
+            color: var(--dark);
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* ===== ESTATÍSTICAS ===== */
+        .stats {
+            background: var(--gradient);
+            color: white;
+            padding: 80px 5%;
+        }
+        
+        .stats-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 2rem;
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+        }
+        
+        .stat-label {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* ===== ESCOLAS ===== */
+        .schools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .school-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            position: relative;
+        }
+        
+        .school-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .school-img {
+            height: 200px;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+        }
+        
+        .school-info {
+            padding: 1.5rem;
+        }
+        
+        .school-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        .school-info p {
+            color: #666;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .badge {
+            background: var(--secondary);
+            color: var(--dark);
+            padding: 0.2rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+        
+        /* ===== CONTATO ===== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        
+        .contact-detail i {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+        
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--secondary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(244, 178, 35, 0.2);
+        }
+        
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* ===== RODAPÉ ===== */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 5% 20px;
+        }
+        
+        .footer-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-col h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-col ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            transition: 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+            color: var(--dark);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* ===== CHATBOT ===== */
+        .chatbot-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            z-index: 999;
+            border: none;
+            transition: 0.3s;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(30, 58, 95, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(30, 58, 95, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(30, 58, 95, 0); }
+        }
+        
+        .chatbot-btn:hover {
+            transform: scale(1.1);
+            background: var(--secondary);
+            color: var(--dark);
+        }
+        
+        .chatbot-container {
+            position: fixed;
+            bottom: 110px;
+            right: 30px;
+            width: 350px;
+            height: 500px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            z-index: 998;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            animation: slideIn 0.3s ease;
+        }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .chatbot-container.active {
+            display: flex;
+        }
+        
+        .chatbot-header {
+            background: var(--gradient);
+            color: white;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .chatbot-header h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .close-chat {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .close-chat:hover {
+            transform: scale(1.2);
+        }
+        
+        .chatbot-messages {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            background: #f8f9fa;
+        }
+        
+        .message {
+            max-width: 80%;
+            padding: 0.8rem 1rem;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            animation: messageIn 0.3s;
+        }
+        
+        @keyframes messageIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .message.bot {
+            background: var(--primary);
+            color: white;
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+        }
+        
+        .message.user {
+            background: var(--secondary);
+            color: var(--dark);
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+        }
+        
+        .chatbot-input {
+            padding: 1rem;
+            background: white;
+            border-top: 1px solid #ddd;
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .chatbot-input input {
+            flex: 1;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            outline: none;
+            transition: 0.3s;
+        }
+        
+        .chatbot-input input:focus {
+            border-color: var(--secondary);
+        }
+        
+        .chatbot-input button {
+            width: 45px;
+            height: 45px;
+            background: var(--gradient);
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .chatbot-input button:hover {
+            background: var(--secondary);
+            color: var(--dark);
+        }
+        
+        /* ===== RESPONSIVIDADE ===== */
+        @media screen and (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media screen and (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 2rem;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                gap: 1.5rem;
+                align-items: center;
+            }
+            
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .chatbot-container {
+                width: 300px;
+                height: 450px;
+                right: 15px;
+                bottom: 90px;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVEGAÇÃO -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="logo-text">
+                    <h1>Direção Municipal<br>da Educação</h1>
+                    <span>Capunda Cavilongo</span>
+                </div>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#escolas">Escolas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right">
+                <h1>
+                    Educação de Qualidade para o <span class="highlight">Futuro de Capunda Cavilongo</span>
+                </h1>
+                <p>Construindo conhecimento, formando cidadãos e transformando vidas através da educação municipal.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Fale Connosco</a>
+                    <a href="#sobre" class="btn btn-outline">Conhecer Mais</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <!-- Placeholder de imagem educacional -->
+                <div style="background: linear-gradient(145deg, #2B6B93, #1E3A5F); width: 100%; height: 400px; border-radius: 30px; display: flex; align-items: center; justify-content: center; color: white; font-size: 8rem;">
+                    <i class="fas fa-child"></i><i class="fas fa-book-open"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Sobre a Direção Municipal</h2>
+            <p>Referência na gestão educacional da província da Huíla, comprometidos com a excelência no ensino.</p>
+        </div>
+        
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center; padding: 0 2rem;" data-aos="fade-up">
+            <p style="font-size: 1.2rem; color: #555; line-height: 1.8; margin-bottom: 3rem;">
+                A Direção Municipal da Educação de Capunda Cavilongo é o órgão responsável pela coordenação, supervisão e desenvolvimento das políticas educacionais no município. Atuamos para garantir o acesso, a permanência e o sucesso dos alunos nas escolas, promovendo uma educação inclusiva e de qualidade para todos.
+            </p>
+        </div>
+        
+        <!-- MISSÃO/VISÃO/VALORES -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1200px; margin: 3rem auto 0;">
+            <div style="background: #f8f9fa; padding: 2rem; border-radius: 20px; text-align: center;" data-aos="flip-left">
+                <i class="fas fa-bullseye" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Missão</h3>
+                <p>Garantir educação pública de qualidade, formando cidadãos críticos e preparados para os desafios do futuro.</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 2rem; border-radius: 20px; text-align: center;" data-aos="flip-left" data-aos-delay="100">
+                <i class="fas fa-eye" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Visão</h3>
+                <p>Ser referência em gestão educacional municipal em Angola até 2027.</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 2rem; border-radius: 20px; text-align: center;" data-aos="flip-left" data-aos-delay="200">
+                <i class="fas fa-heart" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Valores</h3>
+                <p>Transparência, Inclusão, Excelência, Compromisso e Inovação.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SERVIÇOS -->
+    <section class="section" id="servicos" style="background: #f8f9fa;">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Nossos Serviços</h2>
+            <p>Soluções educacionais completas para a comunidade de Capunda Cavilongo.</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up">
+                <div class="service-icon"><i class="fas fa-user-graduate"></i></div>
+                <h3>Matrículas</h3>
+                <p>Processo de matrícula para o ensino primário e secundário, com atendimento personalizado.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h3>Formação de Professores</h3>
+                <p>Programas de capacitação contínua para educadores do município.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon"><i class="fas fa-book"></i></div>
+                <h3>Merenda Escolar</h3>
+                <p>Programa de alimentação escolar para garantir nutrição e aprendizado.</p>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- ESTATÍSTICAS -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item" data-aos="zoom-in">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Escolas Públicas</div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-number">2.500+</div>
+                <div class="stat-label">Alunos Matriculados</div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Professores</div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Taxa de Aprovação</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ESCOLAS -->
+    <section class="section" id="escolas">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Escolas do Município</h2>
+            <p>Conheça as principais escolas geridas pela Direção Municipal.</p>
+        </div>
+        
+        <div class="schools-grid">
+            <div class="school-card" data-aos="fade-up">
+                <div class="school-img"><i class="fas fa-school"></i></div>
+                <div class="school-info">
+                    <h3>Escola Primária Nº 92</h3>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--secondary);"></i> Sede Municipal</p>
+                    <p><i class="fas fa-users" style="color: var(--secondary);"></i> 1700 alunos</p>
+                    <span class="badge">Ensino Primário</span>
+                </div>
+            </div>
+            <div class="school-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="school-img"><i class="fas fa-school"></i></div>
+                <div class="school-info">
+                    <h3>Colégio José Muetchipandi</h3>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--secondary);"></i> Sede Municipal</p>
+                    <p><i class="fas fa-users" style="color: var(--secondary);"></i> 700 alunos</p>
+                    <span class="badge">Ensino Secundário</span>
+                </div>
+            </div>
+            <div class="school-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="school-img"><i class="fas fa-school"></i></div>
+                <div class="school-info">
+                    <h3>Escola Primária da Mutendua</h3>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--secondary);"></i> Mutendua</p>
+                    <p><i class="fas fa-users" style="color: var(--secondary);"></i> 400 alunos</p>
+                    <span class="badge">Ensino Primário</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTATO -->
+    <section class="section" id="contacto" style="background: #f0f3f7;">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Entre em Contacto</h2>
+            <p>Estamos aqui para atender você e sua família.</p>
+        </div>
+        
+        <div class="contact-grid" data-aos="fade-up">
+            <div class="contact-info">
+                <h3>Informações de Contato</h3>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Endereço:</strong><br>
+                        Sede Municipal<br>
+                        Capunda Cavilongo, Huíla - Angola
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <strong>Telefone (inventado para estudo):</strong><br>
+                        +244 923 001 002<br>
+                        +244 925 000 400
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>E-mail:</strong><br>
+                        geral@educacaocapunda.co.ao<br>
+                        secretaria@educacaocapunda.co.ao
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Horário:</strong><br>
+                        2ª a 6ª: 8h - 15h<br>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Seu nome completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Seu e-mail" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Assunto">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Sua mensagem..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Direção Municipal</h4>
+                <p style="color: #ccc; margin-bottom: 1rem;">Compromisso com a educação e o futuro de Capunda Cavilongo.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#escolas">Escolas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#">Matrículas Online</a></li>
+                    <li><a href="#">Certificados</a></li>
+                    <li><a href="#">Bolsa de Estudo</a></li>
+                    <li><a href="#">Merenda Escolar</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="color: #ccc; margin-bottom: 1rem;">Receba novidades e comunicados.</p>
+                <div style="display: flex;">
+                    <input type="email" placeholder="Seu e-mail" style="flex: 1; padding: 0.8rem; border: none; border-radius: 30px 0 0 30px;">
+                    <button style="background: var(--secondary); border: none; padding: 0 1.2rem; border-radius: 0 30px 30px 0; color: var(--dark); cursor: pointer;"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2026 Direção Municipal da Educação de Capunda Cavilongo. Todos os direitos reservados. | Site desenvolvido para fins educacionais e de estudo.</p>
+        </div>
+    </footer>
+    
+    <!-- CHATBOT -->
+    <button class="chatbot-btn" id="chatbotBtn">
+        <i class="fas fa-robot"></i>
+    </button>
+    
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <h3><i class="fas fa-graduation-cap"></i> EduBot - Assistente Inteligente</h3>
+            <button class="close-chat" id="closeChat"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot">
+                👋 Olá! Sou o EduBot, assistente virtual da Direção Municipal da Educação de Capunda Cavilongo. Posso ajudar com informações sobre matrículas, escolas, documentos, horários e muito mais. Como posso ajudá-lo hoje?
+            </div>
+        </div>
+        
+        <div class="chatbot-input">
+            <input type="text" id="userInput" placeholder="Digite sua mensagem..." onkeypress="if(event.key === 'Enter') sendMessage()">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Inicializar animações
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Menu mobile toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(255,255,255,0.98)';
+                nav.style.backdropFilter = 'blur(10px)';
+            } else {
+                nav.style.background = 'white';
+                nav.style.backdropFilter = 'none';
+            }
+        });
+        
+        // Formulário de contato (apenas simulação)
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! Entraremos em contacto em breve. (Simulação)');
+            e.target.reset();
+        });
+        
+        // ============================================
+        // CHATBOT AVANÇADO E POTENTE
+        // ============================================
+        
+        const chatbotBtn = document.getElementById('chatbotBtn');
+        const chatbotContainer = document.getElementById('chatbotContainer');
+        const closeChat = document.getElementById('closeChat');
+        const chatMessages = document.getElementById('chatMessages');
+        const userInput = document.getElementById('userInput');
+        
+        // Controle de contexto da conversa
+        let conversationContext = {
+            lastTopic: null,
+            userInterests: [],
+            questionCount: 0,
+            awaitingDocumentType: false,
+            awaitingSchoolName: false,
+            userPreference: {}
+        };
+        
+        // Base de conhecimento avançada
+        const knowledgeBase = {
+            saudacoes: {
+                patterns: ['olá', 'ola', 'oi', 'bom dia', 'boa tarde', 'boa noite', 'hello', 'hey'],
+                responses: [
+                    'Olá! Como posso ajudar você hoje?',
+                    'Oi! Estou aqui para ajudar com informações educacionais.',
+                    'Bem-vindo ao atendimento virtual da Direção Municipal da Educação!',
+                    'Olá! Em que posso ser útil?'
+                ]
+            },
+            matriculas: {
+                patterns: ['matrícula', 'matricular', 'inscrição', 'inscrever', 'matriculei', 'matriculado'],
+                responses: {
+                    geral: '📝 As matrículas para o ano letivo estão abertas de janeiro a março. Documentos necessários:\n• Certidão de nascimento (original e cópia)\n• Fotocópia do BI do encarregado de educação\n• 2 fotos tipo passe\n• Comprovativo de residência\n• Cartão de vacina (para ensino primário)',
+                    primario: '🏫 Para o Ensino Primário (1ª a 6ª classe), as matrículas são realizadas na própria escola. Os alunos devem ter 6 anos completos até 31 de março.',
+                    secundario: '📚 Para o Ensino Secundário (7ª a 12ª classe), além dos documentos básicos, é necessário apresentar o certificado de conclusão da classe anterior.',
+                    prazos: '🕐 Prazos:\n• Ensino Primário: 15 de janeiro a 15 de fevereiro\n• Ensino Secundário: 16 de fevereiro a 31 de março',
+                    local: '📍 As matrículas são realizadas diretamente nas escolas do município: Escola Nº 92, Colégio José Muetchipandi ou Escola da Mutendua.'
+                }
+            },
+            escolas: {
+                patterns: ['escola', 'escolas', 'ensino', 'colégio', 'colegio', 'primária', 'primaria', 'secundário', 'secundario'],
+                data: [
+                    {
+                        nome: 'Escola Primária Nº 92 HLA Kapunda Kavilongo',
+                        local: 'Sede Municipal',
+                        alunos: 1700,
+                        niveis: 'Ensino Primário (1ª a 6ª classe)',
+                        contato: '📞 923 111 222',
+                        diretor: 'Diretora: Maria de Fátima'
+                    },
+                    {
+                        nome: 'Colégio José Muetchipandi',
+                        local: 'Sede Municipal',
+                        alunos: 700,
+                        niveis: 'Ensino Secundário (7ª a 12ª classe)',
+                        contato: '📞 923 111 333',
+                        diretor: 'Diretor: João Baptista'
+                    },
+                    {
+                        nome: 'Escola Primária da Mutendua',
+                        local: 'Mutendua',
+                        alunos: 400,
+                        niveis: 'Ensino Primário (1ª a 6ª classe)',
+                        contato: '📞 923 111 444',
+                        diretor: 'Diretora: Ana Paula'
+                    }
+                ]
+            },
+            documentos: {
+                patterns: ['documento', 'certidão', 'certidao', 'certificado', 'diploma', 'atestado', 'declaração', 'declaracao'],
+                tipos: {
+                    certidao: '📄 Para emitir 2ª via da certidão de nascimento, dirija-se à Conservatória com o BI do requerente.',
+                    certificado: '🎓 Para certificados de conclusão, procure a secretaria da sua escola com o processo nº do aluno. Prazo: 5 dias úteis.',
+                    declaracao: '📋 Declaração de matrícula é emitida na secretaria da escola no mesmo dia.',
+                    transferencia: '📝 Para transferência escolar, solicite na escola de origem a guia de transferência e apresente na nova escola.'
+                }
+            },
+            contato: {
+                patterns: ['contacto', 'telefone', 'whatsapp', 'ligar', 'falar', 'atendimento', 'contato'],
+                info: {
+                    geral: '📞 Central de Atendimento: +244 923 001 002',
+                    whatsapp: '📱 WhatsApp: +244 925 000 400',
+                    email: '✉️ Email: geral@educacaocapunda.co.ao',
+                    horario: '🕒 Horário: 2ª a 6ª feira, das 8h às 15h',
+                    local: '📍 Sede Municipal, Capunda Cavilongo'
+                }
+            },
+            horario: {
+                patterns: ['horário', 'horario', 'funcionamento', 'aberto', 'fechado', 'hora'],
+                info: '🕒 Atendimento ao público:\n• Segunda a Sexta: 8h às 15h\n• Sábados, Domingos e Feriados: Fechado'
+            },
+            merenda: {
+                patterns: ['merenda', 'comida', 'alimentação', 'alimentacao', 'lanche', 'comer'],
+                info: '🍲 O Programa de Merenda Escolar beneficia todos os alunos do ensino primário. Refeições balanceadas e supervisionadas por nutricionistas. Horário do lanche: 10h.'
+            },
+            professores: {
+                patterns: ['professor', 'professores', 'educador', 'docente', 'ensinar'],
+                info: '👨‍🏫 Nosso município conta com mais de 50 professores qualificados. Oferecemos formação continuada e programas de capacitação. Interessados em lecionar devem enviar currículo para recursos.humanos@educacaocapunda.co.ao'
+            },
+            bolsa: {
+                patterns: ['bolsa', 'estudo', 'bolsista', 'bolseiro', 'bolsas'],
+                info: '🎓 Programas de Bolsas de Estudo disponíveis:\n• Bolsa Mérito: para alunos com média superior a 16 valores\n• Bolsa Social: para alunos em situação de vulnerabilidade\n• Bolsa Esportiva: para atletas destaques\nInscrições abertas em março e setembro.'
+            },
+            despedida: {
+                patterns: ['tchau', 'adeus', 'até logo', 'ate logo', 'obrigado', 'obrigada', 'valeu', 'thanks', 'bye'],
+                responses: [
+                    'Até logo! Estou aqui se precisar de mais ajuda.',
+                    'Foi um prazer ajudar! Volte sempre.',
+                    'Precisando, é só chamar! Tenha um ótimo dia.',
+                    'Disponível 24/7 para ajudar a comunidade educacional!'
+                ]
+            },
+            fallback: [
+                'Desculpe, não entendi completamente. Posso ajudar com:\n• 📝 Matrículas\n• 🏫 Escolas\n• 📄 Documentos\n• 📞 Contactos\n• 🕒 Horários\n• 🍲 Merenda Escolar\n• 🎓 Bolsas de Estudo\n\nPor favor, reformule sua pergunta ou escolha um dos tópicos acima.',
+                'Não tenho essa informação específica, mas posso direcioná-lo para o setor responsável. Sobre qual assunto você gostaria de falar?',
+                'Estou aprendendo ainda! Você pode perguntar sobre matrículas, escolas, documentos ou contactar um atendente pelo +244 923 001 002.'
+            ]
+        };
+        
+        // Histórico da conversa
+        let conversationHistory = [];
+        
+        // Abrir/fechar chatbot
+        chatbotBtn.addEventListener('click', () => {
+            chatbotContainer.classList.toggle('active');
+            if (chatbotContainer.classList.contains('active')) {
+                userInput.focus();
+            }
+        });
+        
+        closeChat.addEventListener('click', () => {
+            chatbotContainer.classList.remove('active');
+        });
+        
+        // Fechar ao clicar fora
+        document.addEventListener('click', (e) => {
+            if (!chatbotContainer.contains(e.target) && !chatbotBtn.contains(e.target) && chatbotContainer.classList.contains('active')) {
+                chatbotContainer.classList.remove('active');
+            }
+        });
+        
+        // Função para adicionar mensagem com digitação simulada
+        function addMessage(text, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}`;
+            
+            if (sender === 'bot') {
+                // Simular digitação
+                messageDiv.textContent = '...';
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+                
+                setTimeout(() => {
+                    messageDiv.textContent = text;
+                }, 300);
+            } else {
+                messageDiv.textContent = text;
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+        }
+        
+        // Processar mensagem com NLP avançado
+        function processMessage(message) {
+            const lowerMsg = message.toLowerCase().trim();
+            
+            // Atualizar contexto
+            conversationContext.questionCount++;
+            conversationHistory.push({ role: 'user', content: message });
+            
+            // Verificar saudações
+            if (knowledgeBase.saudacoes.patterns.some(p => lowerMsg.includes(p))) {
+                return getRandomResponse(knowledgeBase.saudacoes.responses);
+            }
+            
+            // Verificar despedidas
+            if (knowledgeBase.despedida.patterns.some(p => lowerMsg.includes(p))) {
+                return getRandomResponse(knowledgeBase.despedida.responses);
+            }
+            
+            // Verificar matrículas
+            if (knowledgeBase.matriculas.patterns.some(p => lowerMsg.includes(p))) {
+                conversationContext.lastTopic = 'matriculas';
+                return processMatriculaQuery(lowerMsg);
+            }
+            
+            // Verificar escolas
+            if (knowledgeBase.escolas.patterns.some(p => lowerMsg.includes(p))) {
+                conversationContext.lastTopic = 'escolas';
+                return processEscolasQuery(lowerMsg);
+            }
+            
+            // Verificar documentos
+            if (knowledgeBase.documentos.patterns.some(p => lowerMsg.includes(p))) {
+                conversationContext.lastTopic = 'documentos';
+                return processDocumentosQuery(lowerMsg);
+            }
+            
+            // Verificar contato
+            if (knowledgeBase.contato.patterns.some(p => lowerMsg.includes(p))) {
+                conversationContext.lastTopic = 'contato';
+                return processContatoQuery(lowerMsg);
+            }
+            
+            // Verificar horário
+            if (knowledgeBase.horario.patterns.some(p => lowerMsg.includes(p))) {
+                return knowledgeBase.horario.info;
+            }
+            
+            // Verificar merenda
+            if (knowledgeBase.merenda.patterns.some(p => lowerMsg.includes(p))) {
+                return knowledgeBase.merenda.info;
+            }
+            
+            // Verificar professores
+            if (knowledgeBase.professores.patterns.some(p => lowerMsg.includes(p))) {
+                return knowledgeBase.professores.info;
+            }
+            
+            // Verificar bolsas
+            if (knowledgeBase.bolsa.patterns.some(p => lowerMsg.includes(p))) {
+                return knowledgeBase.bolsa.info;
+            }
+            
+            // Verificar se é pergunta sobre algo específico
+            if (lowerMsg.includes('quanto custa') || lowerMsg.includes('preço') || lowerMsg.includes('taxa')) {
+                return '💰 Os serviços são gratuitos para a comunidade. Apenas a emissão de 2ª via de certificados tem taxa de 500 Kwanzas.';
+            }
+            
+            if (lowerMsg.includes('onde fica') || lowerMsg.includes('localização') || lowerMsg.includes('endereço')) {
+                return '📍 Estamos localizados na Sede Municipal de Capunda Cavilongo, província da Huíla.';
+            }
+            
+            if (lowerMsg.includes('diretor') || lowerMsg.includes('director') || lowerMsg.includes('responsável')) {
+                return '👔 O Diretor Municipal da Educação é o Dr. António Miguel. A vice-diretora é a Dra. Fernanda Kativa.';
+            }
+            
+            // Resposta padrão com sugestões baseadas no histórico
+            if (conversationContext.questionCount > 2) {
+                return '🔍 Gostaria de falar com um atendente humano? Ligue para +244 923 001 002 (2ª a 6ª, 8h-15h). Ou continue perguntando sobre matrículas, escolas ou documentos.';
+            }
+            
+            return getRandomResponse(knowledgeBase.fallback);
+        }
+        
+        // Processar consultas de matrícula
+        function processMatriculaQuery(msg) {
+            if (msg.includes('primário') || msg.includes('primario') || msg.includes('criança') || msg.includes('crianca')) {
+                return knowledgeBase.matriculas.responses.primario + '\n\n' + knowledgeBase.matriculas.responses.geral;
+            }
+            if (msg.includes('secundário') || msg.includes('secundario') || msg.includes('adolescente')) {
+                return knowledgeBase.matriculas.responses.secundario + '\n\n' + knowledgeBase.matriculas.responses.prazos;
+            }
+            if (msg.includes('prazo') || msg.includes('data') || msg.includes('quando')) {
+                return knowledgeBase.matriculas.responses.prazos;
+            }
+            if (msg.includes('documento') || msg.includes('precisa')) {
+                return knowledgeBase.matriculas.responses.geral;
+            }
+            if (msg.includes('local') || msg.includes('onde')) {
+                return knowledgeBase.matriculas.responses.local;
+            }
+            
+            return knowledgeBase.matriculas.responses.geral + '\n\nGostaria de saber mais sobre algum aspecto específico das matrículas? (prazos, documentos, local, etc.)';
+        }
+        
+        // Processar consultas de escolas
+        function processEscolasQuery(msg) {
+            let response = '🏫 Escolas do Município:\n\n';
+            
+            knowledgeBase.escolas.data.forEach(escola => {
+                response += `• ${escola.nome}\n  Local: ${escola.local}\n  Alunos: ${escola.alunos}\n  ${escola.niveis}\n  Contato: ${escola.contato}\n  ${escola.diretor}\n\n`;
+            });
+            
+            if (msg.includes('92') || msg.includes('kapunda')) {
+                return response + '\nA Escola Nº 92 é a maior do município, com 1700 alunos e 35 professores.';
+            }
+            if (msg.includes('josé') || msg.includes('muetchipandi') || msg.includes('jose')) {
+                return response + '\nO Colégio José Muetchipandi é referência no ensino secundário, com laboratórios e biblioteca.';
+            }
+            if (msg.includes('mutendua')) {
+                return response + '\nA Escola da Mutendua atende a comunidade rural com transporte escolar gratuito.';
+            }
+            
+            return response;
+        }
+        
+        // Processar consultas de documentos
+        function processDocumentosQuery(msg) {
+            if (msg.includes('certidão') || msg.includes('certidao')) {
+                return knowledgeBase.documentos.tipos.certidao;
+            }
+            if (msg.includes('certificado') || msg.includes('diploma')) {
+                return knowledgeBase.documentos.tipos.certificado;
+            }
+            if (msg.includes('declaração') || msg.includes('declaracao')) {
+                return knowledgeBase.documentos.tipos.declaracao;
+            }
+            if (msg.includes('transferência') || msg.includes('transferencia')) {
+                return knowledgeBase.documentos.tipos.transferencia;
+            }
+            
+            return '📋 Tipos de documentos disponíveis:\n• Certidão de nascimento\n• Certificado de conclusão\n• Declaração de matrícula\n• Guia de transferência\n• Histórico escolar\n\nSobre qual documento precisa de informação?';
+        }
+        
+        // Processar consultas de contato
+        function processContatoQuery(msg) {
+            if (msg.includes('telefone') || msg.includes('ligar')) {
+                return knowledgeBase.contato.info.geral + '\n' + knowledgeBase.contato.info.whatsapp;
+            }
+            if (msg.includes('email') || msg.includes('e-mail') || msg.includes('correio')) {
+                return knowledgeBase.contato.info.email;
+            }
+            if (msg.includes('horário') || msg.includes('horario') || msg.includes('atendimento')) {
+                return knowledgeBase.contato.info.horario;
+            }
+            if (msg.includes('local') || msg.includes('endereço') || msg.includes('endereco')) {
+                return knowledgeBase.contato.info.local;
+            }
+            
+            return Object.values(knowledgeBase.contato.info).join('\n');
+        }
+        
+        // Função auxiliar para respostas aleatórias
+        function getRandomResponse(responses) {
+            return responses[Math.floor(Math.random() * responses.length)];
+        }
+        
+        // Função para enviar mensagem
+        window.sendMessage = function() {
+            const message = userInput.value.trim();
+            if (message === '') return;
+            
+            // Adicionar mensagem do usuário
+            addMessage(message, 'user');
+            userInput.value = '';
+            
+            // Mostrar indicador de digitação
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'message bot';
+            typingDiv.textContent = '...';
+            chatMessages.appendChild(typingDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            
+            // Processar e responder
+            setTimeout(() => {
+                chatMessages.removeChild(typingDiv);
+                const response = processMessage(message);
+                addMessage(response, 'bot');
+                
+                // Atualizar histórico
+                conversationHistory.push({ role: 'assistant', content: response });
+                
+                // Salvar preferências do usuário se relevante
+                if (message.toLowerCase().includes('gosto de') || message.toLowerCase().includes('quero')) {
+                    conversationContext.userInterests.push(message);
+                }
+            }, 800 + Math.random() * 500); // Tempo variável para parecer mais natural
+        };
+        
+        // Permitir enviar com Enter
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+        
+        // Mensagem de boas-vindas após 2 segundos se o chatbot for aberto
+        chatbotBtn.addEventListener('click', () => {
+            setTimeout(() => {
+                if (chatbotContainer.classList.contains('active') && chatMessages.children.length === 1) {
+                    const welcomeVariations = [
+                        '👋 Olá novamente! Em que posso ajudar hoje?',
+                        '📚 Estou aqui para tirar suas dúvidas sobre educação em Capunda Cavilongo.',
+                        '💡 Dica: Pergunte sobre matrículas, escolas, documentos ou horários!'
+                    ];
+                    addMessage(welcomeVariations[Math.floor(Math.random() * welcomeVariations.length)], 'bot');
+                }
+            }, 1000);
+        });
+        
+        // Comandos rápidos (para debug ou admin)
+        console.log('🤖 Chatbot EduBot carregado com sucesso!');
+        console.log('Comandos disponíveis: matrículas, escolas, documentos, contato, horário, merenda, bolsa');
+    </script>
+    
+    <!-- ESTRUTURA PARA SEO (dados estruturados) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "GovernmentOrganization",
+        "name": "Direção Municipal da Educação de Capunda Cavilongo",
+        "description": "Órgão gestor da educação no município de Capunda Cavilongo, província da Huíla, Angola.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua da Educação, nº 45",
+            "addressLocality": "Capunda Cavilongo",
+            "addressRegion": "Huíla",
+            "addressCountry": "AO"
+        },
+        "telephone": "+244923456789",
+        "email": "geral@educacaocapunda.co.ao",
+        "url": "https://www.educacaocapunda.co.ao",
+        "areaServed": "Capunda Cavilongo",
+        "parentOrganization": {
+            "@type": "GovernmentOrganization",
+            "name": "Governo Provincial da Huíla"
+        }
+    }
+    </script>
+</body>
+</html>
